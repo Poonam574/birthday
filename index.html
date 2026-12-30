@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy birthday, Rahul</title>
+<meta name="claude:search" content="A swipe-up birthday greeting for a brother, made for phones. You swipe through a night-road story, tap a button saying you are ready, and confetti bursts with birthday wishes.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{--night:#101a3d;--ink:#fff;--lane:#ffc933;--flame:#ff6b35;--sky:#8fb4ff;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit;margin:0}
+html,body{height:100%}
+body{background:var(--night);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,sans-serif}
+main{height:100%;overflow-y:auto;scroll-snap-type:y mandatory}
+section{min-height:100%;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:20px;padding:28px}
+h1,h2{font-size:clamp(3rem,15vw,6rem);line-height:1;font-weight:800}
+h1{color:var(--lane)}
+p{font-size:1.25rem;max-width:22ch;color:var(--sky);line-height:1.45}
+button{font:800 1.2rem "Bricolage Grotesque",system-ui,sans-serif;background:var(--flame);color:var(--night);border:0;border-radius:40px;padding:16px 34px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+.road{width:90px;height:180px;background:repeating-linear-gradient(var(--lane) 0 34px,transparent 34px 60px) center/10px 100%;background-repeat:repeat-y;border-inline:5px solid var(--sky);animation:drive 1s linear infinite}
+@keyframes drive{to{background-position:center 60px}}
+i{position:fixed;top:-12px;width:9px;height:15px;animation:fall 3s ease-in forwards;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+body{background:radial-gradient(circle at 50% 25%,#2b3f8f,var(--night) 65%)}
+h1,h2{text-shadow:0 1px 0 #d96a2b,0 3px 0 #b9521f,0 5px 0 #983f15,0 7px 0 #772f0d,0 16px 22px #000a}
+button{box-shadow:0 7px 0 #a93c14,0 14px 20px #0008;transition:transform .1s,box-shadow .1s}
+button:active{transform:translateY(6px);box-shadow:0 1px 0 #a93c14}
+.road{width:150px;transform:perspective(260px) rotateX(52deg);background-color:#070c22;box-shadow:0 0 35px #8fb4ff88}
+.scene{width:120px;height:150px;perspective:600px;display:grid;place-items:center}
+.box{width:100px;height:100px;position:relative;transform-style:preserve-3d;animation:spin 7s linear infinite}
+.box b{position:absolute;inset:0;border:2px solid #fff6;background:linear-gradient(90deg,transparent 42%,var(--lane) 42% 58%,transparent 58%),linear-gradient(135deg,var(--flame),#c2255c)}
+.box b:nth-child(1){transform:translateZ(50px)}
+.box b:nth-child(2){transform:rotateY(90deg) translateZ(50px)}
+.box b:nth-child(3){transform:rotateY(180deg) translateZ(50px)}
+.box b:nth-child(4){transform:rotateY(-90deg) translateZ(50px)}
+.box b:nth-child(5){transform:rotateX(90deg) translateZ(50px)}
+.box b:nth-child(6){transform:rotateX(-90deg) translateZ(50px)}
+@keyframes spin{from{transform:rotateX(-22deg) rotateY(0)}to{transform:rotateX(-22deg) rotateY(360deg)}}
+section>*{transition:transform .8s,opacity .8s}
+section.away>*{opacity:0;transform:perspective(700px) rotateX(-70deg) translateY(50px)}
+.balloons{display:flex;gap:26px;margin-bottom:30px}
+.balloons em{width:58px;height:72px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff,var(--flame) 30%,#7a1f08);position:relative;animation:bob 3s ease-in-out infinite alternate}
+.balloons em:nth-child(2){background:radial-gradient(circle at 32% 28%,#fff,var(--lane) 30%,#8a6200);animation-delay:-1s}
+.balloons em:nth-child(3){background:radial-gradient(circle at 32% 28%,#fff,var(--sky) 30%,#23408c);animation-delay:-2s}
+.balloons em::after{content:"";position:absolute;left:50%;top:100%;width:1px;height:40px;background:#fff8}
+@keyframes bob{to{transform:translateY(-18px) rotate(6deg)}}
+.cake{width:220px;height:190px;position:relative}
+.cake s{position:absolute;left:30px;right:30px;bottom:65px;height:65px;border-radius:50%/22px;background:radial-gradient(ellipse 80px 12px at 50% 12px,#ffd9e6 98%,transparent),linear-gradient(90deg,#8f1d4a,#ff6f9f,#8f1d4a)}
+.cake s:last-child{left:0;right:0;bottom:0;height:80px;z-index:0}
+.cake s:first-of-type{z-index:1}
+.cake u{position:absolute;bottom:118px;left:70px;width:9px;height:44px;background:var(--lane);z-index:2}
+.cake u:nth-child(2){left:105px}.cake u:nth-child(3){left:140px}
+.cake u::after{content:"";position:absolute;bottom:100%;left:-3px;width:15px;height:23px;border-radius:50% 50% 50% 50%/65% 65% 35% 35%;background:var(--flame);box-shadow:0 0 22px 8px #ffc93399;animation:bob .4s infinite alternate}
+.cake.out u::after{display:none}
+@media (prefers-reduced-motion:reduce){.balloons em,.cake u::after{animation:none!important}.road,.box,i{animation:none}i{display:none}section>*{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<section>
+<div class="scene" aria-hidden="true"><div class="box"><b></b><b></b><b></b><b></b><b></b><b></b></div></div>
+<h2>Hey Rahul bro</h2>
+<p>Something is waiting for you.</p>
+<button data-go="1">Swipe up to open</button>
+</section>
+<section>
+<div aria-hidden="true" class="balloons"><em></em><em></em><em></em></div>
+<h1>Happy birthday, Rahul!</h1>
+<p>To my brother, my first best friend and my forever backup.</p>
+<button data-go="2">Cut to the cake</button>
+</section>
+<section>
+<h2>Make a wish</h2>
+<div class="cake" aria-hidden="true"><u></u><u></u><u></u><s></s><s></s></div>
+<p id="msg">Close your eyes, Rahul. Then blow out the candles.</p>
+<button id="blow">Blow the candles</button>
+<button data-go="3">Next</button>
+</section>
+<section>
+<div class="road" aria-hidden="true"></div>
+<h2>Start the new journey</h2>
+<p>A new year, new goals, new wins. Are you ready?</p>
+<button id="ready">Yes, I’m ready</button>
+</section>
+<section>
+<h1>Let’s go!</h1>
+<p id="wish">May this year bring you success, good health and lots of happiness. I’m always with you, Rahul. Partner in crime, today and always.</p>
+<button id="again">Celebrate again</button>
+</section>
+</main>
+<script>
+const s=document.querySelectorAll('section');
+const go=n=>s[n].scrollIntoView({behavior:'smooth'});
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(+b.dataset.go));
+function party(){
+  const c=['#ffc933','#ff6b35','#8fb4ff','#fff'];
+  for(let k=0;k<90;k++){
+    const e=document.createElement('i');
+    e.style.left=Math.random()*100+'vw';
+    e.style.background=c[k%4];
+    e.style.animationDelay=Math.random()+'s';
+    e.onanimationend=()=>e.remove();
+    document.body.append(e);
+  }
+}
+ready.onclick=()=>{go(4);party()};
+blow.onclick=()=>{document.querySelector('.cake').classList.add('out');msg.textContent='Wish locked. It’s going to come true!';party()};
+again.onclick=party;
+s.forEach((x,n)=>x.addEventListener('click',e=>{if(!e.target.closest('button')&&s[n+1])go(n+1)}));
+const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('away',e.intersectionRatio<.4)),{threshold:[0,.4]});
+s.forEach(x=>io.observe(x));
+</script>
+</body>
+</html>
